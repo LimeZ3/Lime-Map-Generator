@@ -1,0 +1,372 @@
+{
+  "strategy_dataset": {
+    "source_record": "data/processed/strategy_annotation_batch/v1.2.1/f1ae04e925f139a8/final_validation.json",
+    "scope": "Automated strategy measures for exact FAF map versions, using the supported static 1v1 setup.",
+    "state": "passed",
+    "run_id": "f1ae04e925f139a8",
+    "pipeline_version": "1.2.1",
+    "total": 3108,
+    "counts": {
+      "complete": 2764,
+      "excluded": 329,
+      "failed": 15
+    },
+    "training_splits": {
+      "train": 2236,
+      "validation": 243,
+      "test": 285,
+      "quarantine": 0
+    },
+    "training_families": 2554,
+    "sealed_maps_checked": 2764,
+    "calibration_sha256": "0b8fbb613f2713078773a3c0cd625c5943161022633d49792e479f54f16541a4"
+  },
+  "community_questionnaire": {
+    "source_record": "docs/annotation-collection-milestone.md",
+    "observed_on": "2026-10-14",
+    "catalog_entries": 14841,
+    "contributors": 8,
+    "distinct_participant_map_contributions": 103,
+    "scope": "Production verification snapshot for the community annotation tool."
+  },
+  "terrain_evaluation": {
+    "source_records": [
+      "data/models/terrain_curated_overnight_results_v1/summary.json",
+      "data/models/terrain_curated_overnight_results_v1/multiscale/samples/final/metrics.json"
+    ],
+    "water_sweep_samples_per_model": 12,
+    "water_sweep_seeds": 4,
+    "training": {
+      "small": {
+        "parameters": 2988787,
+        "updates": 20864,
+        "hours": 1.0058116666666723,
+        "best_step": 20864,
+        "best_hours": 1.0002650000000075,
+        "best_validation": 0.011700187300898366,
+        "final_validation": 0.011700187300898366
+      },
+      "multiscale": {
+        "parameters": 28812291,
+        "updates": 51269,
+        "hours": 6.884131944444444,
+        "best_step": 36509,
+        "best_hours": 4.892165833333323,
+        "best_validation": 0.009677433310683872,
+        "final_validation": 0.010174645005050834
+      }
+    },
+    "water": {
+      "small": {
+        "mean_absolute_error_pp": 2.2287495930989585,
+        "maximum_raw_to_final_area_change_pp": 0.1190185546875
+      },
+      "multiscale": {
+        "mean_absolute_error_pp": 2.1824137369791665,
+        "maximum_raw_to_final_area_change_pp": 0.112152099609375
+      }
+    },
+    "controls": {
+      "small": {
+        "front_wider": {
+          "raw": {
+            "in_expected_direction": 4,
+            "comparable": 4,
+            "total": 4,
+            "differences": [
+              93.18465152877246,
+              41.73771297302068,
+              173.81506896917483,
+              134.2832667517244
+            ]
+          },
+          "final": {
+            "in_expected_direction": 4,
+            "comparable": 4,
+            "total": 4,
+            "differences": [
+              50.828212332569706,
+              10.582404976343014,
+              80.47055933646453,
+              45.220720716436546
+            ]
+          }
+        },
+        "bottleneck_stronger": {
+          "raw": {
+            "in_expected_direction": 2,
+            "comparable": 4,
+            "total": 4,
+            "differences": [
+              0.04502414557402368,
+              -0.03150106687690035,
+              0.015394795905716463,
+              -0.0314652774057852
+            ]
+          },
+          "final": {
+            "in_expected_direction": 3,
+            "comparable": 4,
+            "total": 4,
+            "differences": [
+              -0.009543060889982025,
+              0.037301047957850164,
+              0.020144545951207404,
+              0.007102608498212759
+            ]
+          }
+        },
+        "restriction_longer": {
+          "raw": {
+            "in_expected_direction": 0,
+            "comparable": 4,
+            "total": 4,
+            "differences": [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "final": {
+            "in_expected_direction": 1,
+            "comparable": 4,
+            "total": 4,
+            "differences": [
+              0.0,
+              0.0,
+              1.0,
+              0.0
+            ]
+          }
+        },
+        "fragmentation_higher": {
+          "raw": {
+            "in_expected_direction": 4,
+            "comparable": 4,
+            "total": 4,
+            "differences": [
+              0.5297460982995573,
+              0.2490272373540856,
+              0.22029560148540483,
+              0.6112852664576802
+            ]
+          },
+          "final": {
+            "in_expected_direction": 4,
+            "comparable": 4,
+            "total": 4,
+            "differences": [
+              0.4941634241245136,
+              0.5642023346303502,
+              0.7470817120622568,
+              0.06652806652806653
+            ]
+          }
+        },
+        "connectivity_raw": {
+          "baseline": {
+            "connected": 4,
+            "total": 4
+          },
+          "disconnected": {
+            "connected": 4,
+            "total": 4
+          }
+        },
+        "connectivity_final": {
+          "baseline": {
+            "connected": 4,
+            "total": 4
+          },
+          "disconnected": {
+            "connected": 4,
+            "total": 4
+          }
+        }
+      },
+      "multiscale": {
+        "front_wider": {
+          "raw": {
+            "in_expected_direction": 3,
+            "comparable": 4,
+            "total": 4,
+            "differences": [
+              79.0237154383903,
+              21.720512024842662,
+              44.96402782346604,
+              -17.302001931453674
+            ]
+          },
+          "final": {
+            "in_expected_direction": 3,
+            "comparable": 4,
+            "total": 4,
+            "differences": [
+              85.56696453281376,
+              10.634981285218771,
+              45.934873602953076,
+              -19.841681602870437
+            ]
+          }
+        },
+        "bottleneck_stronger": {
+          "raw": {
+            "in_expected_direction": 2,
+            "comparable": 4,
+            "total": 4,
+            "differences": [
+              0.0927764169191585,
+              -0.015607926910563341,
+              0.19233622610052936,
+              -0.1811999509208232
+            ]
+          },
+          "final": {
+            "in_expected_direction": 3,
+            "comparable": 4,
+            "total": 4,
+            "differences": [
+              0.05531515587001545,
+              0.004912990301584541,
+              0.20445076706560183,
+              -0.13445349569300225
+            ]
+          }
+        },
+        "restriction_longer": {
+          "raw": {
+            "in_expected_direction": 0,
+            "comparable": 4,
+            "total": 4,
+            "differences": [
+              0.0,
+              0.0,
+              0.0,
+              -37.05101025104523
+            ]
+          },
+          "final": {
+            "in_expected_direction": 1,
+            "comparable": 4,
+            "total": 4,
+            "differences": [
+              0.0,
+              0.0,
+              1.0,
+              -29.030415825835235
+            ]
+          }
+        },
+        "fragmentation_higher": {
+          "raw": {
+            "in_expected_direction": 3,
+            "comparable": 3,
+            "total": 4,
+            "differences": [
+              0.5875486381322956,
+              0.6498054474708171,
+              0.5175097276264592
+            ]
+          },
+          "final": {
+            "in_expected_direction": 3,
+            "comparable": 3,
+            "total": 4,
+            "differences": [
+              0.6498054474708171,
+              0.16342412451361865,
+              0.7315175097276264
+            ]
+          }
+        },
+        "connectivity_raw": {
+          "baseline": {
+            "connected": 4,
+            "total": 4
+          },
+          "disconnected": {
+            "connected": 4,
+            "total": 4
+          }
+        },
+        "connectivity_final": {
+          "baseline": {
+            "connected": 4,
+            "total": 4
+          },
+          "disconnected": {
+            "connected": 4,
+            "total": 4
+          }
+        }
+      }
+    },
+    "multiscale_seed_303_examples": [
+      {
+        "seed": 303,
+        "requested_water_fraction": 0.05,
+        "measured_final_water_fraction": 0.02089691162109375
+      },
+      {
+        "seed": 303,
+        "requested_water_fraction": 0.2,
+        "measured_final_water_fraction": 0.15808868408203125
+      },
+      {
+        "seed": 303,
+        "requested_water_fraction": 0.45,
+        "measured_final_water_fraction": 0.44719696044921875
+      }
+    ]
+  },
+  "joint_model_diagnostic": {
+    "source_records": [
+      "docs/joint_sources_12h.md",
+      "docs/joint_source_diagnostics.md"
+    ],
+    "recorded_on": "2026-10-25",
+    "source_target_channels": 13,
+    "stopped_at_update": 22947,
+    "held_out_denoising_loss_t500": 0.0228252,
+    "source_start_a_density_integral": 1.0,
+    "one_fresh_sample_start_a_density_integral_original_ema_sampler": 109.65,
+    "interpretation": "These values are integrals of density fields. Only the source integral encodes one start."
+  },
+  "playable_export": {
+    "source_records": [
+      "docs/first-playable-map.md",
+      "data/exports/heatmap_reclaim_composer_v1/maps/mapgen_sym_heatmap_medium.v0001/mapgen_composition.json"
+    ],
+    "map": "MapGen Heatmap Medium 303",
+    "map_folder": "mapgen_sym_heatmap_medium.v0001",
+    "milestone_recorded_on": "2026-10-25",
+    "terrain_seed": 303,
+    "requested_water_fraction": 0.2,
+    "map_width_km": 10,
+    "players": 2,
+    "mass_extractor_markers": 32,
+    "hydrocarbon_markers": 2,
+    "trees": 2694,
+    "rocks": 644,
+    "validation_scope": "Game load and informal owner playability judgment for one frozen demo."
+  },
+  "preview_files": {
+    "assets/first-playable-preview.png": {
+      "source_record": "data/exports/heatmap_reclaim_composer_v1/maps/mapgen_sym_heatmap_medium.v0001/mapgen_sym_heatmap_medium_preview.png",
+      "sha256": "dbd287e3896e5be631d0cb7a438ae25f663c804f027c15a067fbd46cd0d91109"
+    },
+    "assets/seed303-water05.png": {
+      "source_record": "data/models/terrain_curated_overnight_results_v1/multiscale/samples/final/seed303_water05.png",
+      "sha256": "7fd0b9fbf2a57382e3eb77a0cba386e7dfd1fc217208171e20adcae73aa22f18"
+    },
+    "assets/seed303-water20.png": {
+      "source_record": "data/models/terrain_curated_overnight_results_v1/multiscale/samples/final/seed303_water20.png",
+      "sha256": "e0bc77479105e3b66694988dcc0de10557b724ebfa8e06932c41b49db02a7697"
+    },
+    "assets/seed303-water45.png": {
+      "source_record": "data/models/terrain_curated_overnight_results_v1/multiscale/samples/final/seed303_water45.png",
+      "sha256": "1899a8687e5af4dba67a80df04b4b112110453433a35e8eca488c2f0f0bc969a"
+    }
+  }
+}

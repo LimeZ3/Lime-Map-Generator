@@ -1,0 +1,18 @@
+{
+  "map_key": "9675_18616",
+  "map_name": "Adaptive Tabula Rasa",
+  "source": "direct_user_report_2026-11-04",
+  "status": "user_accepted_validation",
+  "tested_subset": "factory-space-rejected regions; precise IDs/count not reported",
+  "factory_can_be_placed": 1,
+  "battleship_can_be_produced": 1,
+  "battleship_survives_production": 0,
+  "gameplay_valid_production_space": 0,
+  "rejection_confirmed": 1,
+  "ejection_to_land": 1,
+  "death_reported_immediate": 1,
+  "time_to_death_seconds": null,
+  "trial_count": null,
+  "region_ids": null,
+  "meaning": "Legal factory fit exists, but battleships are forced onto land and die. Supports the gameplay production-space rejection, not a claim of engine placement illegality."
+}

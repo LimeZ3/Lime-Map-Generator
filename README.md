@@ -4,6 +4,10 @@ An open-source study project for the AI Systems course at Fontys in the Netherla
 
 **Status: experimental research software, not a finished or competitively validated map generator.**
 
+## Assessment evidence
+
+The [Part 2 evidence index](docs/assessment-evidence/README.md) links the saved map preview, experiment measurements, and playtest evidence. The [online MapGen Project Atlas](https://mapgen-project-atlas.elven-bowl-7506.chatgpt.site/) provides an interactive reference for the project.
+
 ## Who is building this, and how?
 
 I am a mechatronics student with student-level C++ experience. My current Python and general software development skills are not sufficient to build this entire project independently, so I rely heavily on AI coding agents for implementation. I guide that work through development strategy and planning informed by my course. Learning to direct, inspect, and evaluate AI-assisted development is part of the study project.
